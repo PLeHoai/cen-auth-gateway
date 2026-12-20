@@ -21,7 +21,7 @@ sequenceDiagram
     participant O as OPA Sidecar (UDS)
     participant U as app-a-core:8443
 
-    C->>E: GET /api/v1/orders (Cookie: <field>=eyJ...; theme=light)
+    C->>E: GET /api/v1/orders (Cookie: <field>=eyJ..., theme=light)
     E->>E: Match legacy-v1 route & strip X-Tenant-Id / X-Principal-Id / X-Capabilities
     E->>S: gRPC ext_authz Check(cookie, authorization, custom header, x-auth-vendor)
     Note over S: Precedence: Cookie[<field>] → Authorization: Bearer (legacy-scoped) → Header[<field>]
@@ -109,7 +109,7 @@ sequenceDiagram
         R-->>S: ACTIVE
         S->>O: Flatten corporate roles → UI capabilities
         O-->>S: ALLOW
-        E->>U: HTTP/2 mTLS (Cookie stripped; X-Principal-Id, X-Tenant-Id, X-Capabilities)
+        E->>U: HTTP/2 mTLS (Cookie stripped - X-Principal-Id, X-Tenant-Id, X-Capabilities)
     end
 ```
 

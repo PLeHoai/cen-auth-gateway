@@ -66,7 +66,7 @@ The legacy JWT field name and fallback transport are bound via Spring `@Configur
 
 | Environment Variable | Default | Accepted Values / Behavior |
 | :--- | :--- | :--- |
-| `LEGACY_ACCESS_TOKEN_FIELD_NAME` | `access-token` | Any valid HTTP cookie/header token name (`[!#$%&'*+\-.^_`|~0-9A-Za-z]+`). Used as primary `Cookie` key and custom fallback header name. |
+| `LEGACY_ACCESS_TOKEN_FIELD_NAME` | `access-token` | Any valid HTTP cookie/header token name (`[!#$%&'*+\-.^_`\|~0-9A-Za-z]+`). Used as primary `Cookie` key and custom fallback header name. |
 | `LEGACY_ACCESS_TOKEN_FALLBACK_SOURCE` | `BOTH` | `NONE` (cookie only) · `AUTHORIZATION_BEARER` (cookie → `Authorization: Bearer <jwt>`, legacy-route scoped) · `CUSTOM_HEADER` (cookie → custom header) · `BOTH` (cookie → Bearer → custom header). |
 
 **Safety guarantees:**
