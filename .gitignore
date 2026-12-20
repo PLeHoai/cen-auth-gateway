@@ -1,0 +1,59 @@
+# AI Studio Artifacts
+.aistudio
+**/.aistudio/
+public/assets/aistudio/
+metadata.json
+
+# Environment & Secrets
+.env*
+!.env.example
+*.log
+
+# Node & Vite Frontend
+node_modules/
+build/
+dist/
+dist-ssr/
+.vite/
+.cache/
+*.local
+coverage/
+*.tsbuildinfo
+npm-debug.log*
+yarn-debug.log*
+yarn-error.log*
+pnpm-debug.log*
+.playwright-cli/
+
+# Spring Boot & Java (Maven)
+target/
+!.mvn/wrapper/maven-wrapper.jar
+pom.xml.tag
+pom.xml.releaseBackup
+pom.xml.versionsBackup
+pom.xml.next
+release.properties
+dependency-reduced-pom.xml
+buildNumber.properties
+.mvn/timing.properties
+hs_err_pid*
+replay_pid*
+
+# IntelliJ IDEA (All Project Files)
+.idea/
+*.iml
+*.iws
+*.ipr
+out/
+
+# OS Artifacts
+.DS_Store
+Thumbs.db
+Desktop.ini
+
+# env
+!**/*.env.example
+!**/example.*
+*..env
+*.env
+!example.*
